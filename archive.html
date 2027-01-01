@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Фото- и видеоархив – Олег Иванцов</title>
-<meta name="description" content="Фотоархив Олега Иванцова (1993–2024) – музыканта из Старой Купавны, основателя «Квартета имени Достоевского» и Cupastate. 72 фотографии, дипломы, благодарность и 47 видеозаписей.">
+<meta name="description" content="Фотоархив Олега Иванцова (1993–2024) – музыканта из Старой Купавны, основателя «Квартета имени Достоевского» и Cupastate. 72 фотографии, дипломы, благодарность и 49 видеозаписей.">
 <link rel="canonical" href="https://www.olegivantsov.com/archive.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:title" content="Фото- и видеоархив Олега Иванцова">
@@ -103,6 +103,23 @@
   .vframe{aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000;box-shadow:0 24px 60px rgba(0,0,0,.6)}
   .vframe iframe{display:block;width:100%;height:100%;border:none}
   .vlb figcaption{margin-top:14px;text-align:center;font-family:var(--font-body);font-size:14px;color:var(--muted)}
+  .local-video{padding:60px 76px;grid-template-columns:minmax(0,1fr)}
+  .local-video video{display:block;width:100%;height:auto;max-height:calc(100vh - 172px);
+    max-height:calc(100dvh - 172px);object-fit:contain;background:#000;border-radius:8px}
+  .local-video .portrait{width:min(100%,calc((100vh - 172px)*9/16));width:min(100%,calc((100dvh - 172px)*9/16))}
+  .local-video .portrait video{aspect-ratio:9/16}
+  @media(max-width:720px){
+    .local-video{padding:58px 12px 64px}
+    .local-video .lb-close{top:6px;right:12px}
+    .local-video .lb-prev,.local-video .lb-next{top:auto;bottom:10px;translate:none}
+  }
+  @media(max-height:500px) and (orientation:landscape){
+    .local-video{padding:6px 70px}
+    .local-video .lb-close{top:6px;right:12px}
+    .local-video video{max-height:calc(100vh - 12px);max-height:calc(100dvh - 12px)}
+    .local-video .portrait{width:min(100%,54vh)}
+    .local-video figcaption{display:none}
+  }
   h2 .count{font-family:var(--font-body);font-size:14px;font-weight:500;color:var(--dim);text-transform:none}
   .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:26px}
   .vid figcaption{margin-top:12px;display:flex;flex-direction:column;gap:4px}
@@ -122,7 +139,7 @@
   <div class="wrap">
     <p class="kicker">Архив</p>
     <h1>Фото- и видеоархив</h1>
-    <p class="lead">72 фотографии Олега Иванцова – от детства в Старой Купавне до съёмок последних лет. Здесь же можно посмотреть <a href="#diplomy">пять дипломов и благодарность</a>, а также <a href="#video">47 видеозаписей</a>.</p>
+    <p class="lead">72 фотографии Олега Иванцова – от детства в Старой Купавне до съёмок последних лет. Здесь же можно посмотреть <a href="#diplomy">пять дипломов и благодарность</a>, а также <a href="#video">49 видеозаписей</a>.</p>
     <a class="back" href="/">← На главную</a>
   </div>
 </header>
@@ -258,11 +275,15 @@
 <section id="video">
   <div class="wrap">
     <p class="kicker">Видео</p>
-    <h2>Видеоархив <span class="count">47</span></h2>
-    <p class="note">Записи с канала Олега на YouTube. Нажмите на кадр, чтобы посмотреть.</p>
+    <h2>Видеоархив <span class="count">49</span></h2>
+    <p class="note">Нажмите на кадр, чтобы посмотреть запись.</p>
 
-    <h3>Песни и концертные записи <span class="count">20</span></h3>
+    <h3>Песни и концертные записи <span class="count">21</span></h3>
     <div class="vgrid">
+      <a class="vcell" href="#v-concert-turkey" aria-label="Смотреть: Концертная запись в клубе в Турции">
+        <span class="vthumb"><img src="archive/video/concert.jpg" alt="" loading="lazy" decoding="async" width="720" height="1280" style="object-position:50% 58%"><span class="vlen">4:19</span><span class="vplay" aria-hidden="true"></span></span>
+        <span class="vtitle">Концертная запись в клубе в Турции</span>
+      </a>
       <a class="vcell" href="#v-SUCFpstkxq8" aria-label="Смотреть: Квартет им. Достоевского - Мотыльки"><span class="vthumb"><img src="archive/yt/SUCFpstkxq8.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="vlen">6:20</span><span class="vplay" aria-hidden="true"></span></span><span class="vtitle">Квартет им. Достоевского - Мотыльки</span></a>
       <a class="vcell" href="#v-gkH2XCimySI" aria-label="Смотреть: Квартет им. Достоевского - В тяжёлый час (Сингл 2016)"><span class="vthumb"><img src="archive/yt/gkH2XCimySI.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="vlen">4:25</span><span class="vplay" aria-hidden="true"></span></span><span class="vtitle">Квартет им. Достоевского - В тяжёлый час (Сингл 2016)</span></a>
       <a class="vcell" href="#v-7jvfGJ4xWBA" aria-label="Смотреть: Квартет им. Достоевского - Живым (25/17 cover)"><span class="vthumb"><img src="archive/yt/7jvfGJ4xWBA.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="vlen">3:40</span><span class="vplay" aria-hidden="true"></span></span><span class="vtitle">Квартет им. Достоевского - Живым (25/17 cover)</span></a>
@@ -303,8 +324,12 @@
       <a class="vcell" href="#v-o9rTg9ha4Aw" aria-label="Смотреть: Песня Владимира Высоцкого - Моя цыганская. Исполняет Олег Иванцов."><span class="vthumb"><img src="archive/yt/o9rTg9ha4Aw.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="vlen">3:15</span><span class="vplay" aria-hidden="true"></span></span><span class="vtitle">Песня Владимира Высоцкого - Моя цыганская. Исполняет Олег Иванцов.</span></a>
     </div>
 
-    <h3>Интервью и фильм <span class="count">6</span></h3>
+    <h3>Интервью, фильм и театр <span class="count">7</span></h3>
     <div class="vgrid">
+      <a class="vcell" href="#v-smert" aria-label="Смотреть: Обзор спектакля «Смерть» по пьесе Владимира Набокова">
+        <span class="vthumb"><img src="archive/video/smert.jpg" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="vlen">12:53</span><span class="vplay" aria-hidden="true"></span></span>
+        <span class="vtitle">Обзор спектакля «Смерть» по пьесе Владимира Набокова</span>
+      </a>
       <a class="vcell" href="#v-ScrzgnD5f2I" aria-label="Смотреть: Олег - о жизни"><span class="vthumb"><img src="archive/yt/ScrzgnD5f2I.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="vlen">17:29</span><span class="vplay" aria-hidden="true"></span></span><span class="vtitle">Олег - о жизни</span></a>
       <a class="vcell" href="#v-zc-aFw7PTRU" aria-label="Смотреть: Родик - о рекламе, Укупнике и новом альбоме"><span class="vthumb"><img src="archive/yt/zc-aFw7PTRU.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="vlen">7:31</span><span class="vplay" aria-hidden="true"></span></span><span class="vtitle">Родик - о рекламе, Укупнике и новом альбоме</span></a>
       <a class="vcell" href="#v-vwjOjGJ5TNM" aria-label="Смотреть: Зест - о Фейсе, российском гражданстве и новом альбоме"><span class="vthumb"><img src="archive/yt/vwjOjGJ5TNM.jpg" alt="" loading="lazy" decoding="async" width="320" height="180"><span class="vlen">10:51</span><span class="vplay" aria-hidden="true"></span></span><span class="vtitle">Зест - о Фейсе, российском гражданстве и новом альбоме</span></a>
@@ -450,7 +475,18 @@
   <span class="lb-num">6 / 6</span>
 </div>
 
-<div class="lb vlb" id="v-SUCFpstkxq8"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-XgwpCiy62r0" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-gkH2XCimySI" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/SUCFpstkxq8" loading="lazy" title="Квартет им. Достоевского - Мотыльки" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Квартет им. Достоевского - Мотыльки</figcaption></figure></div>
+<div class="lb vlb local-video" id="v-concert-turkey">
+  <a class="lb-close" href="#video" aria-label="Закрыть">×</a>
+  <a class="lb-prev" href="#v-XgwpCiy62r0" aria-label="Предыдущее">‹</a>
+  <a class="lb-next" href="#v-SUCFpstkxq8" aria-label="Следующее">›</a>
+  <figure class="portrait">
+    <video controls playsinline preload="none" width="720" height="1280" poster="archive/video/concert.jpg" src="archive/video/concert.mp4" aria-label="Концертная запись в клубе в Турции">
+      <a href="archive/video/concert.mp4">Открыть видео</a>
+    </video>
+    <figcaption>Концертная запись в клубе в Турции</figcaption>
+  </figure>
+</div>
+<div class="lb vlb" id="v-SUCFpstkxq8"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-concert-turkey" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-gkH2XCimySI" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/SUCFpstkxq8" loading="lazy" title="Квартет им. Достоевского - Мотыльки" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Квартет им. Достоевского - Мотыльки</figcaption></figure></div>
 <div class="lb vlb" id="v-gkH2XCimySI"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-SUCFpstkxq8" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-7jvfGJ4xWBA" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/gkH2XCimySI" loading="lazy" title="Квартет им. Достоевского - В тяжёлый час (Сингл 2016)" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Квартет им. Достоевского - В тяжёлый час (Сингл 2016)</figcaption></figure></div>
 <div class="lb vlb" id="v-7jvfGJ4xWBA"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-gkH2XCimySI" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-AR-zW0Tv-Wo" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/7jvfGJ4xWBA" loading="lazy" title="Квартет им. Достоевского - Живым (25/17 cover)" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Квартет им. Достоевского - Живым (25/17 cover)</figcaption></figure></div>
 <div class="lb vlb" id="v-AR-zW0Tv-Wo"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-7jvfGJ4xWBA" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-Xz0mW51o2o4" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/AR-zW0Tv-Wo" loading="lazy" title="Квартет им.Достоевского - В тяжелый час" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Квартет им.Достоевского - В тяжелый час</figcaption></figure></div>
@@ -479,8 +515,19 @@
 <div class="lb vlb" id="v-ceKN_AKFgoo"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-szHkPfbYDqQ" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-kxsZqO7rhcY" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/ceKN_AKFgoo" loading="lazy" title="#CoverChallenge №1 - Песня о Земле (В.С. Высоцкий cover)" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>#CoverChallenge №1 - Песня о Земле (В.С. Высоцкий cover)</figcaption></figure></div>
 <div class="lb vlb" id="v-kxsZqO7rhcY"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-ceKN_AKFgoo" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-hns_yURDSEc" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/kxsZqO7rhcY" loading="lazy" title="#CoverChallenge №2 - Время Колокольчиков (СашБаш cover)" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>#CoverChallenge №2 - Время Колокольчиков (СашБаш cover)</figcaption></figure></div>
 <div class="lb vlb" id="v-hns_yURDSEc"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-kxsZqO7rhcY" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-o9rTg9ha4Aw" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/hns_yURDSEc" loading="lazy" title="#CoverChallenge№3 - Идиот (Саграда cover)" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>#CoverChallenge№3 - Идиот (Саграда cover)</figcaption></figure></div>
-<div class="lb vlb" id="v-o9rTg9ha4Aw"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-hns_yURDSEc" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-ScrzgnD5f2I" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/o9rTg9ha4Aw" loading="lazy" title="Песня Владимира Высоцкого - Моя цыганская. Исполняет Олег Иванцов." allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Песня Владимира Высоцкого - Моя цыганская. Исполняет Олег Иванцов.</figcaption></figure></div>
-<div class="lb vlb" id="v-ScrzgnD5f2I"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-o9rTg9ha4Aw" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-zc-aFw7PTRU" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/ScrzgnD5f2I" loading="lazy" title="Олег - о жизни" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Олег - о жизни</figcaption></figure></div>
+<div class="lb vlb" id="v-o9rTg9ha4Aw"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-hns_yURDSEc" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-smert" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/o9rTg9ha4Aw" loading="lazy" title="Песня Владимира Высоцкого - Моя цыганская. Исполняет Олег Иванцов." allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Песня Владимира Высоцкого - Моя цыганская. Исполняет Олег Иванцов.</figcaption></figure></div>
+<div class="lb vlb local-video" id="v-smert">
+  <a class="lb-close" href="#video" aria-label="Закрыть">×</a>
+  <a class="lb-prev" href="#v-o9rTg9ha4Aw" aria-label="Предыдущее">‹</a>
+  <a class="lb-next" href="#v-ScrzgnD5f2I" aria-label="Следующее">›</a>
+  <figure>
+    <video controls playsinline preload="none" width="1280" height="720" poster="archive/video/smert.jpg" src="archive/video/smert.mp4" aria-label="Обзор спектакля «Смерть» по пьесе Владимира Набокова">
+      <a href="archive/video/smert.mp4">Открыть видео</a>
+    </video>
+    <figcaption>Обзор спектакля «Смерть» по пьесе Владимира Набокова</figcaption>
+  </figure>
+</div>
+<div class="lb vlb" id="v-ScrzgnD5f2I"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-smert" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-zc-aFw7PTRU" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/ScrzgnD5f2I" loading="lazy" title="Олег - о жизни" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Олег - о жизни</figcaption></figure></div>
 <div class="lb vlb" id="v-zc-aFw7PTRU"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-ScrzgnD5f2I" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-vwjOjGJ5TNM" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/zc-aFw7PTRU" loading="lazy" title="Родик - о рекламе, Укупнике и новом альбоме" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Родик - о рекламе, Укупнике и новом альбоме</figcaption></figure></div>
 <div class="lb vlb" id="v-vwjOjGJ5TNM"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-zc-aFw7PTRU" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-Z5tokd3q0N0" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/vwjOjGJ5TNM" loading="lazy" title="Зест - о Фейсе, российском гражданстве и новом альбоме" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Зест - о Фейсе, российском гражданстве и новом альбоме</figcaption></figure></div>
 <div class="lb vlb" id="v-Z5tokd3q0N0"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-vwjOjGJ5TNM" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-eZl64sTWfLE" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/Z5tokd3q0N0" loading="lazy" title="Влад - о деньгах, драйве и новом альбоме." allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Влад - о деньгах, драйве и новом альбоме.</figcaption></figure></div>
@@ -496,7 +543,7 @@
 <div class="lb vlb" id="v-dFdxXIVHqdE"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-LO1RbLjSbbo" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-iWJdHtUdlrg" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/dFdxXIVHqdE" loading="lazy" title="Приглашение на День Рождения" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Приглашение на День Рождения</figcaption></figure></div>
 <div class="lb vlb" id="v-iWJdHtUdlrg"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-dFdxXIVHqdE" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-Is2-xddPkj4" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/iWJdHtUdlrg" loading="lazy" title="Приглашение на концерт 10.07.16" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Приглашение на концерт 10.07.16</figcaption></figure></div>
 <div class="lb vlb" id="v-Is2-xddPkj4"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-iWJdHtUdlrg" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-XgwpCiy62r0" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/Is2-xddPkj4" loading="lazy" title="Приглашение на концерт в Москве 29-го декабря 2015-го" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Приглашение на концерт в Москве 29-го декабря 2015-го</figcaption></figure></div>
-<div class="lb vlb" id="v-XgwpCiy62r0"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-Is2-xddPkj4" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-SUCFpstkxq8" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/XgwpCiy62r0" loading="lazy" title="Концерт памяти Олега Иванцова в ЦК «Акрихин» 26.07.2025" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Концерт памяти Олега Иванцова в ЦК «Акрихин» 26.07.2025</figcaption></figure></div>
+<div class="lb vlb" id="v-XgwpCiy62r0"><a class="lb-close" href="#video" aria-label="Закрыть">×</a><a class="lb-prev" href="#v-Is2-xddPkj4" aria-label="Предыдущее">‹</a><a class="lb-next" href="#v-concert-turkey" aria-label="Следующее">›</a><figure><div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/XgwpCiy62r0" loading="lazy" title="Концерт памяти Олега Иванцова в ЦК «Акрихин» 26.07.2025" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Концерт памяти Олега Иванцова в ЦК «Акрихин» 26.07.2025</figcaption></figure></div>
 
 <footer>
   <div class="wrap">
@@ -505,5 +552,22 @@
   </div>
 </footer>
 
+<script>
+  // Скрытый проигрыватель не должен продолжать воспроизведение.
+  const clips = document.querySelectorAll('.local-video video');
+  function pauseHiddenClips() {
+    for (const clip of clips) {
+      if (!clip.closest(':target')) clip.pause();
+    }
+  }
+  window.addEventListener('hashchange', pauseHiddenClips);
+  window.addEventListener('pagehide', () => clips.forEach(clip => clip.pause()));
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a.vcell, a.lb-prev, a.lb-next');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const clip = document.getElementById(link.hash.slice(1))?.querySelector('video');
+    if (clip) clip.play().catch(() => {}); // Остаётся доступна кнопка плеера.
+  });
+</script>
 </body>
 </html>
